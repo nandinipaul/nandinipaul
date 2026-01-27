@@ -16,7 +16,7 @@ I have hands-on experience with **HTML, CSS, and JavaScript**, and I’m gradual
 ## 🧰 Tech Stack  
 
 
-## 🧰 Tech Stack  
+
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" title="Java"/>
