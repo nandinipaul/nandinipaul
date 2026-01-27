@@ -15,7 +15,7 @@ I have hands-on experience with **HTML, CSS, and JavaScript**, and I’m gradual
 
 ## 🧰 Tech Stack  
 
-<img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="120"/>
+
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45"/>
